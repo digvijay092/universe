@@ -1,0 +1,118 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Galaxy</title> 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"  
+    rel="stylesheet"> 
+    <link rel="stylesheet" href="bootstrap.css"> 
+</head> 
+<style>
+    body { 
+    background: #0a192f; 
+    color: white; 
+    font-family: 'Poppins', sans-serif; 
+} 
+.custom-nav { 
+    background: linear-gradient(90deg, #007bff, #00c6ff); 
+} 
+.gallery { 
+    border-radius: 15px; 
+    overflow: hidden; 
+    transition: 0.4s; 
+    margin-bottom: 20px; 
+} 
+.gallery img { 
+    height: 200px; 
+    object-fit: cover; 
+} 
+.Galaxy { 
+    background: linear-gradient(45deg, #f6f7fa, #9daeca); 
+ 
+} 
+.Mars { 
+    background: linear-gradient(45deg, #f5f6f7, #eff0f1); 
+} 
+.Solar { 
+    background: linear-gradient(45deg, #fcfdfd, #edeef0); 
+} 
+.gallery:hover { 
+    transform: translateY(-10px) scale(1.03); 
+    box-shadow: 0 10px 30px rgba(0, 198, 255, 0.5); 
+} 
+ 
+</style>
+<body> 
+    <nav class="navbar navbar-dark custom-nav"> 
+        <div class="container justify-content-center"> 
+            <a class="navbar-brand fw-bold fs-3 text-center">Explore Universe and Galaxy</a> 
+        </div> 
+    </nav> 
+    <section class="hero text-center d-flex align-items-center"> 
+        <div class="container"> 
+            <h1 class="hero-title">Know & View Your Galaxy</h1> 
+            <p class=""hero-sub>How the structure of Universe is build Up</p> 
+            <a href="#" class="btn btn-primary hero-btn">Explore Now</a> 
+        </div> 
+    </section> 
+    <div class="container mt-5"> 
+        <div class="row"> 
+            <div class="col-md-4"> 
+                <div class="card gallery Galaxy"> 
+                    <img src="./img/Galaxy.jpg"> 
+                        <div class="card-body text-center"> 
+                            <h5>Galaxy</h5> 
+                            <p>Everyone is their own separate galaxy.</p> 
+                            <a href="#" class="btn btn-light">More Info</a> 
+                        </div> 
+                    </div> 
+                </div> 
+            <div class="col-md-4"> 
+            <div class="card gallery Mars"> 
+                <img src="./img/Mars.jfif"> 
+                    <div class="card-body text-center"> 
+                        <h5>Mars</h5> 
+                        <p>A Mars a day helps you work, rest and play.</p> 
+                        <a href="#" class="btn btn-light">More Info</a> 
+                    </div> 
+                </div> 
+            </div> 
+            <div class="col-md-4"> 
+                <div class="card gallery Solar"> 
+                    <img src="./img/Solar.jpg"> 
+                        <div class="card-body text-center"> 
+                            <h5>Solar System</h5> 
+                            <p>The solar system should be viewed as our backyard</p> 
+                            <a href="#" class="btn btn-light">More Info</a> 
+                        </div> 
+                    </div> 
+                </div> 
+            </div> 
+        </div> 
+    <section class="stats text-center mt-5 p-5"> 
+        <div class="container"> 
+            <div class="row"> 
+                <div class="col-md-4"> 
+                    <h2>100k to 120k light-years</h2> 
+                    <p>Size of the Milky Way</p> 
+                </div> 
+                <div class="col-md-4"> 
+                    <h2>8</h2> 
+                    <p>Planets in Solar System</p> 
+                </div> 
+            <div class="col-md-4"> 
+                <h2>Sun</h2> 
+                <p>Center of Solar System</p> 
+            </div> 
+        </div> 
+    </div> 
+    </section> 
+<footer class="bg-dark text-center text-light p-3"> 
+ <p>© 2026 THE UNIVERSE</p> 
+</footer> 
+</body> 
+</html> 
+ 
+ 
+ 
